@@ -23,44 +23,69 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-black text-white selection:bg-white selection:text-black">
       {/* SECTION 1 — Hero */}
-      <section className="relative min-h-[100dvh] flex flex-col items-center justify-center px-6 py-24 text-center overflow-hidden">
-        {/* VIDEO COLLAGE BACKGROUND — replace src values with your actual video URLs */}
-        <div className="absolute inset-0 -z-10">
-          <div className="grid grid-cols-3 md:grid-cols-4 h-full w-full">
-            {[
-              // TODO: Replace each src with a path to your video clip, e.g. "/videos/clip1.mp4"
-              // You can also use hosted URLs from Cloudflare, S3, etc.
-              null, null, null, null,
-              null, null, null, null,
-              null, null, null, null,
-            ].map((src, i) => (
-              <div key={i} className="relative overflow-hidden">
-                {src ? (
+      <section className="isolate relative min-h-[100dvh] flex flex-col items-center justify-center px-6 py-24 text-center overflow-hidden">
+        {/* COLLAGE BACKGROUND
+             - Add images/videos as tiles below. Minimum 6 to fill the grid nicely.
+             - type: "image" for photos, type: "video" for .mp4 clips
+             - When only 1 tile exists it renders full-bleed; once you add more it becomes a mosaic grid.
+        */}
+        {(() => {
+          const tiles: { type: "image" | "video"; src: string }[] = [
+            { type: "image", src: "/collage-1.jpeg" },
+            // { type: "image", src: "/collage-2.jpeg" },
+            // { type: "video", src: "/videos/clip2.mp4" },
+          ];
+          const isSingle = tiles.length === 1;
+          return (
+            <div className="absolute inset-0 -z-10">
+              {isSingle ? (
+                // Full-bleed single image/video
+                tiles[0].type === "video" ? (
                   <video
-                    src={src}
-                    autoPlay
-                    muted
-                    loop
-                    playsInline
+                    src={tiles[0].src}
+                    autoPlay muted loop playsInline
                     className="absolute inset-0 w-full h-full object-cover"
                   />
                 ) : (
-                  // Placeholder tile shown until you add real videos
-                  <div
-                    className="absolute inset-0 w-full h-full"
-                    style={{
-                      background: `hsl(${(i * 31) % 360}, 8%, ${6 + (i % 3) * 3}%)`,
-                    }}
+                  <img
+                    src={tiles[0].src}
+                    alt=""
+                    className="absolute inset-0 w-full h-full object-cover"
                   />
-                )}
-              </div>
-            ))}
-          </div>
-          {/* Dark overlay for text legibility */}
-          <div className="absolute inset-0 bg-black/75" />
-          {/* Vignette edges */}
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_30%,_black_100%)]" />
-        </div>
+                )
+              ) : (
+                // Mosaic grid for multiple tiles
+                <div className="grid grid-cols-3 md:grid-cols-4 h-full w-full">
+                  {Array.from({ length: 12 }).map((_, i) => {
+                    const tile = tiles[i % tiles.length];
+                    return (
+                      <div key={i} className="relative overflow-hidden">
+                        {tile.type === "video" ? (
+                          <video
+                            src={tile.src}
+                            autoPlay muted loop playsInline
+                            className="absolute inset-0 w-full h-full object-cover"
+                          />
+                        ) : (
+                          <img
+                            src={tile.src}
+                            alt=""
+                            className="absolute inset-0 w-full h-full object-cover"
+                            style={{ objectPosition: `${(i * 17) % 100}% ${(i * 31) % 100}%` }}
+                          />
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
+              {/* Dark overlay for text legibility */}
+              <div className="absolute inset-0 bg-black/40" />
+              {/* Vignette edges */}
+              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_60%,_black_100%)]" />
+            </div>
+          );
+        })()}
         
         <motion.div 
           initial="hidden"
