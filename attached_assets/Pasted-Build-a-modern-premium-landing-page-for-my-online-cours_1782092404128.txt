@@ -1,0 +1,138 @@
+Build a modern, premium landing page for my online course called “The Freedom Course”.
+
+Theme:
+
+* Clean, minimalist, premium.
+* Black and white design with subtle gradients.
+* Mobile-first.
+* Inspired by Apple, Notion, and modern creator brands.
+* Fast loading.
+* Smooth scroll animations.
+* Strong focus on conversions.
+
+Course creator:
+Roger Rari
+
+Main headline:
+Stop Caring What People Think.
+
+Subheadline:
+Learn the exact process I used to go from socially anxious and terrified of judgement to living freely, talking to strangers, creating content in public, and expressing myself without fear.
+
+Primary CTA Button:
+Pre-Order Now - $39 AUD
+
+Secondary CTA:
+Watch Trailer
+
+Sections:
+
+1. Hero Section
+
+* Large headline
+* Subheadline
+* CTA buttons
+* Background video placeholder
+* Small text:
+    “Founding Member Pricing. Lifetime Access. Price increases to $99 upon launch.”
+
+2. Trailer Section
+
+* Large embedded video area
+* Responsive
+* Autoplay muted optional
+
+3. My Story Section
+
+Title:
+Two Years Ago I Was Terrified.
+
+Content:
+Two years ago I was scared of public transport because there were too many people.
+I was scared to sit next to girls.
+Scared to start conversations.
+Scared of judgement.
+Scared of embarrassing myself.
+
+Today I create content in public viewed by millions, talk to strangers, approach uncomfortable situations, and live with a level of freedom I never thought was possible.
+
+This course breaks down the exact process that helped me transform.
+
+4. What You’ll Learn
+
+Display as modern cards.
+
+Cards:
+
+* Stop Caring About Judgement
+* Overcome Social Anxiety
+* Build Real Confidence
+* Handle Rejection
+* Talk To Anyone
+* Become Socially Free
+
+5. Course Curriculum Preview
+
+Module 1: Why You Care What People Think
+Module 2: The Confidence Myth
+Module 3: Exposure And Fear
+Module 4: Rejection Training
+Module 5: Identity Shifts
+Module 6: Freedom
+
+6. Testimonials Placeholder
+
+Create 3 testimonial cards with placeholder text.
+
+7. FAQ
+
+Questions:
+
+* When does the course launch?
+* Is this for beginners?
+* Will I get future updates?
+* Is there a refund policy?
+
+8. Pricing Section
+
+Title:
+Founding Member Pricing
+
+Price:
+$39 AUD
+
+Features:
+
+* Lifetime Access
+* Future Updates Included
+* Founding Member Pricing
+* Price Increases To $99 After Launch
+
+Large CTA Button:
+Pre-Order Now
+
+9. Final CTA Section
+
+Headline:
+This Isn’t A Course About Confidence.
+
+Subheadline:
+It’s About Freedom.
+
+Button:
+Join The Founding Members
+
+Technical Requirements:
+
+* React
+* Responsive
+* Modern animations
+* SEO friendly
+* Fast loading
+* Stripe Checkout integration placeholder
+* Easy to edit text
+* Professional typography
+* Production ready
+* Include all code necessary to run locally and deploy
+
+That prompt should get Replit AI to generate 80–90% of what you need in one shot. Then you can swap in your trailer video and Stripe link.

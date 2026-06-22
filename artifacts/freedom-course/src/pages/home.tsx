@@ -1,0 +1,348 @@
+import { motion } from "framer-motion";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Play, Check, ChevronDown } from "lucide-react";
+
+const fadeUp = {
+  hidden: { opacity: 0, y: 40 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" } }
+};
+
+const staggerContainer = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.2
+    }
+  }
+};
+
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-black text-white selection:bg-white selection:text-black">
+      {/* SECTION 1 — Hero */}
+      <section className="relative min-h-[100dvh] flex flex-col items-center justify-center px-6 py-24 text-center overflow-hidden">
+        {/* Background gradient/glow effect */}
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-neutral-900 via-black to-black -z-10" />
+        
+        <motion.div 
+          initial="hidden"
+          animate="visible"
+          variants={staggerContainer}
+          className="max-w-4xl mx-auto space-y-8 z-10"
+        >
+          <motion.h1 
+            variants={fadeUp}
+            className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1.1]"
+          >
+            Stop Caring <br className="hidden md:block" /> What People Think.
+          </motion.h1>
+          
+          <motion.p 
+            variants={fadeUp}
+            className="text-lg md:text-xl text-neutral-400 max-w-2xl mx-auto leading-relaxed"
+          >
+            Learn the exact process I used to go from socially anxious and terrified of judgement to living freely, talking to strangers, creating content in public, and expressing myself without fear.
+          </motion.p>
+          
+          <motion.div variants={fadeUp} className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8">
+            <Button size="lg" className="w-full sm:w-auto h-14 px-8 text-lg font-medium bg-white text-black hover:bg-neutral-200 rounded-full" asChild>
+              {/* // TODO: Replace '#checkout' with your Stripe Checkout URL */}
+              <a href="#checkout">Pre-Order Now — $39 AUD</a>
+            </Button>
+            <Button size="lg" variant="outline" className="w-full sm:w-auto h-14 px-8 text-lg font-medium border-neutral-800 hover:bg-neutral-900 rounded-full" asChild>
+              <a href="#trailer">Watch Trailer</a>
+            </Button>
+          </motion.div>
+          
+          <motion.p variants={fadeUp} className="text-sm text-neutral-500 pt-4">
+            Founding Member Pricing. Lifetime Access. <br className="sm:hidden" /> Price increases to $99 upon launch.
+          </motion.p>
+        </motion.div>
+      </section>
+
+      {/* SECTION 2 — Trailer */}
+      <section id="trailer" className="py-24 px-6 bg-neutral-950">
+        <motion.div 
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-100px" }}
+          variants={fadeUp}
+          className="max-w-5xl mx-auto"
+        >
+          <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center tracking-tight">Watch The Trailer</h2>
+          <div className="relative aspect-video bg-black border border-neutral-800 rounded-2xl overflow-hidden group cursor-pointer flex items-center justify-center">
+            {/* Optional: <video autoPlay muted loop className="absolute inset-0 w-full h-full object-cover opacity-50" /> */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+            <div className="relative z-10 w-20 h-20 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+              <Play className="w-8 h-8 text-white ml-1" />
+            </div>
+          </div>
+        </motion.div>
+      </section>
+
+      {/* SECTION 3 — My Story */}
+      <section className="py-32 px-6">
+        <motion.div 
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-100px" }}
+          variants={staggerContainer}
+          className="max-w-3xl mx-auto space-y-12"
+        >
+          <motion.h2 variants={fadeUp} className="text-4xl md:text-6xl font-bold tracking-tighter">
+            Two Years Ago I Was Terrified.
+          </motion.h2>
+          
+          <div className="space-y-8 text-xl md:text-2xl text-neutral-400 leading-relaxed font-light">
+            <motion.p variants={fadeUp}>
+              Two years ago I was scared of public transport because there were too many people. I was scared to sit next to girls. Scared to start conversations. Scared of judgement. Scared of embarrassing myself.
+            </motion.p>
+            <motion.p variants={fadeUp} className="text-white">
+              Today I create content in public viewed by millions, talk to strangers, approach uncomfortable situations, and live with a level of freedom I never thought was possible.
+            </motion.p>
+            <motion.p variants={fadeUp}>
+              This course breaks down the exact process that helped me transform.
+            </motion.p>
+          </div>
+        </motion.div>
+      </section>
+
+      {/* SECTION 4 — What You'll Learn */}
+      <section className="py-32 px-6 bg-neutral-950">
+        <div className="max-w-5xl mx-auto">
+          <motion.h2 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUp}
+            className="text-3xl md:text-5xl font-bold mb-16 tracking-tight text-center"
+          >
+            What You'll Learn
+          </motion.h2>
+          
+          <motion.div 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-50px" }}
+            variants={staggerContainer}
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+          >
+            {[
+              "Stop Caring About Judgement",
+              "Overcome Social Anxiety",
+              "Build Real Confidence",
+              "Handle Rejection",
+              "Talk To Anyone",
+              "Become Socially Free"
+            ].map((item, i) => (
+              <motion.div key={i} variants={fadeUp}>
+                <Card className="bg-black border-neutral-800 h-full">
+                  <CardContent className="p-8 flex items-start gap-4">
+                    <div className="w-8 h-8 rounded-full bg-neutral-900 flex items-center justify-center shrink-0">
+                      <Check className="w-4 h-4 text-white" />
+                    </div>
+                    <span className="text-lg font-medium text-neutral-200">{item}</span>
+                  </CardContent>
+                </Card>
+              </motion.div>
+            ))}
+          </motion.div>
+        </div>
+      </section>
+
+      {/* SECTION 5 — Course Curriculum */}
+      <section className="py-32 px-6">
+        <div className="max-w-3xl mx-auto">
+          <motion.h2 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUp}
+            className="text-3xl md:text-5xl font-bold mb-16 tracking-tight text-center"
+          >
+            Course Curriculum
+          </motion.h2>
+
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUp}
+            className="space-y-4"
+          >
+            {[
+              { num: "01", title: "Why You Care What People Think" },
+              { num: "02", title: "The Confidence Myth" },
+              { num: "03", title: "Exposure And Fear" },
+              { num: "04", title: "Rejection Training" },
+              { num: "05", title: "Identity Shifts" },
+              { num: "06", title: "Freedom" }
+            ].map((module, i) => (
+              <div key={i} className="flex items-center gap-6 p-6 md:p-8 rounded-2xl bg-neutral-950 border border-neutral-900">
+                <span className="text-2xl md:text-3xl font-light text-neutral-600">{module.num}</span>
+                <span className="text-xl md:text-2xl font-medium">{module.title}</span>
+              </div>
+            ))}
+          </motion.div>
+        </div>
+      </section>
+
+      {/* SECTION 6 — Testimonials */}
+      <section className="py-32 px-6 bg-neutral-950">
+        <div className="max-w-6xl mx-auto">
+          <motion.h2 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUp}
+            className="text-3xl md:text-5xl font-bold mb-16 tracking-tight text-center"
+          >
+            What Students Are Saying
+          </motion.h2>
+
+          <motion.div 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={staggerContainer}
+            className="grid grid-cols-1 md:grid-cols-3 gap-6"
+          >
+            {[
+              { name: "James M.", quote: "I used to freeze up even ordering coffee. This course didn't just give me tips, it completely rewired how I view other people. I actually look forward to social situations now." },
+              { name: "Sarah K.", quote: "The rejection training module is worth the price alone. Roger breaks down the exact steps so clearly. I've done things in the last month I wouldn't have dreamed of doing a year ago." },
+              { name: "David T.", quote: "I thought I was just naturally introverted and awkward. Turns out I was just carrying around a lot of fear. This is the most practical, real-world guide to social freedom out there." }
+            ].map((testimonial, i) => (
+              <motion.div key={i} variants={fadeUp}>
+                <Card className="bg-black border-neutral-800 h-full">
+                  <CardContent className="p-8 flex flex-col justify-between h-full space-y-8">
+                    <p className="text-neutral-400 leading-relaxed text-lg font-light">"{testimonial.quote}"</p>
+                    <p className="text-white font-medium">— {testimonial.name}</p>
+                  </CardContent>
+                </Card>
+              </motion.div>
+            ))}
+          </motion.div>
+        </div>
+      </section>
+
+      {/* SECTION 7 — FAQ */}
+      <section className="py-32 px-6">
+        <div className="max-w-3xl mx-auto">
+          <motion.h2 
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUp}
+            className="text-3xl md:text-5xl font-bold mb-16 tracking-tight text-center"
+          >
+            Frequently Asked Questions
+          </motion.h2>
+
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUp}
+          >
+            <Accordion type="single" collapsible className="w-full space-y-4">
+              {[
+                { q: "When does the course launch?", a: "The course is launching very soon. Pre-order now to lock in the founding member price of $39 AUD before it increases to $99." },
+                { q: "Is this for beginners?", a: "Yes — whether you've struggled your whole life or just want to push past a wall, this course was built for real people who want real change." },
+                { q: "Will I get future updates?", a: "Absolutely. Founding members get lifetime access and all future updates included at no extra cost." },
+                { q: "Is there a refund policy?", a: "Yes. If you go through the course and feel it wasn't worth it, reach out within 30 days for a full refund. No questions asked." }
+              ].map((faq, i) => (
+                <AccordionItem key={i} value={`item-${i}`} className="border-neutral-800 bg-neutral-950 px-6 rounded-xl">
+                  <AccordionTrigger className="text-left text-lg font-medium py-6 hover:no-underline [&[data-state=open]>svg]:rotate-180">
+                    {faq.q}
+                  </AccordionTrigger>
+                  <AccordionContent className="text-neutral-400 text-base leading-relaxed pb-6">
+                    {faq.a}
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* SECTION 8 — Pricing */}
+      <section className="py-32 px-6 bg-neutral-950">
+        <motion.div 
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          variants={fadeUp}
+          className="max-w-xl mx-auto"
+        >
+          <div className="bg-black border border-neutral-800 rounded-3xl p-8 md:p-12 text-center relative overflow-hidden">
+            <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-neutral-800 via-white to-neutral-800 opacity-20" />
+            
+            <h2 className="text-2xl md:text-3xl font-bold mb-4">Founding Member Pricing</h2>
+            <div className="flex items-baseline justify-center gap-2 mb-2">
+              <span className="text-6xl md:text-7xl font-bold tracking-tighter">$39</span>
+              <span className="text-xl text-neutral-500 font-medium">AUD</span>
+            </div>
+            <p className="text-neutral-400 mb-10">One-time payment. Lifetime access.</p>
+
+            <ul className="space-y-4 mb-10 text-left max-w-sm mx-auto">
+              {[
+                "Lifetime Access",
+                "Future Updates Included",
+                "Founding Member Pricing",
+                "Price Increases To $99 After Launch"
+              ].map((feature, i) => (
+                <li key={i} className="flex items-center gap-4 text-neutral-300">
+                  <Check className="w-5 h-5 text-white shrink-0" />
+                  <span>{feature}</span>
+                </li>
+              ))}
+            </ul>
+
+            <Button size="lg" className="w-full h-16 text-xl font-medium bg-white text-black hover:bg-neutral-200 rounded-full" asChild>
+              {/* // TODO: Replace '#checkout' with your Stripe Checkout URL */}
+              <a href="#checkout">Pre-Order Now</a>
+            </Button>
+          </div>
+        </motion.div>
+      </section>
+
+      {/* SECTION 9 — Final CTA */}
+      <section className="py-40 px-6 text-center">
+        <motion.div 
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          variants={staggerContainer}
+          className="max-w-4xl mx-auto space-y-12"
+        >
+          <div className="space-y-4">
+            <motion.h2 variants={fadeUp} className="text-4xl md:text-6xl font-bold tracking-tighter">
+              This Isn't A Course About Confidence.
+            </motion.h2>
+            <motion.p variants={fadeUp} className="text-2xl md:text-4xl font-light text-neutral-500">
+              It's About Freedom.
+            </motion.p>
+          </div>
+          
+          <motion.div variants={fadeUp}>
+            <Button size="lg" className="h-16 px-10 text-xl font-medium bg-white text-black hover:bg-neutral-200 rounded-full" asChild>
+              {/* // TODO: Replace '#checkout' with your Stripe Checkout URL */}
+              <a href="#checkout">Join The Founding Members</a>
+            </Button>
+          </motion.div>
+        </motion.div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="py-12 border-t border-neutral-900 text-center text-neutral-600">
+        <div className="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="font-medium text-neutral-400">Roger Rari — The Freedom Course</p>
+          <p className="text-sm">© {new Date().getFullYear()} All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  );
+}
