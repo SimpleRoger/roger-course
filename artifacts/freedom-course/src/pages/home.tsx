@@ -410,7 +410,7 @@ export default function Home() {
                 { q: "When does the course launch?", a: "The course is launching very soon. Pre-order now to lock in the founding member price of $39 AUD before it increases to $99." },
                 { q: "Is this for beginners?", a: "Yes — whether you've struggled your whole life or just want to push past a wall, this course was built for real people who want real change." },
                 { q: "Will I get future updates?", a: "Absolutely. Founding members get lifetime access and all future updates included at no extra cost." },
-                { q: "Is there a refund policy?", a: "Yes. If you go through the entire course — complete every video and still feel it wasn't worth it, reach out within 30 days for a full refund. No questions asked." }
+                { q: "Is there a refund policy?", a: "Yes. If you go through the entire course — complete every video and all the homework assignments and still feel it wasn't worth it, reach out within 30 days for a full refund. No questions asked." }
               ].map((faq, i) => (
                 <AccordionItem key={i} value={`item-${i}`} className="border-neutral-800 bg-neutral-950 px-6 rounded-xl">
                   <AccordionTrigger className="text-left text-lg font-medium py-6 hover:no-underline [&[data-state=open]>svg]:rotate-180">
@@ -437,7 +437,7 @@ export default function Home() {
         >
           <div className="space-y-3">
             <h2 className="text-3xl md:text-4xl font-bold tracking-tighter">My Personal Guarantee</h2>
-            <p className="text-neutral-400 text-lg max-w-xl mx-auto">Yes. If you go through the entire course — complete every video and still feel it wasn't worth it, reach out within 30 days for a full refund. No questions asked.</p>
+            <p className="text-neutral-400 text-lg max-w-xl mx-auto">Yes. If you go through the entire course — complete every video and all the homework assignments and still feel it wasn't worth it, reach out within 30 days for a full refund. No questions asked.</p>
           </div>
           <p className="text-neutral-600 text-sm">— Roger Rari</p>
         </motion.div>
