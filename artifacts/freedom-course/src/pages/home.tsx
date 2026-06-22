@@ -354,6 +354,35 @@ export default function Home() {
         </div>
       </section>
 
+      {/* SECTION 8 — Guarantee / Delivery Video */}
+      <section className="py-24 px-6 bg-black">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          variants={fadeUp}
+          className="max-w-2xl mx-auto text-center space-y-8"
+        >
+          <div className="space-y-3">
+            <h2 className="text-3xl md:text-4xl font-bold tracking-tighter">My Personal Guarantee</h2>
+            <p className="text-neutral-400 text-lg">If you go through the course and feel it wasn't worth it, reach out within 30 days for a full refund. No questions asked.</p>
+          </div>
+          {/* TODO: Replace this placeholder with your guarantee video
+               e.g. <video src="/guarantee.mp4" controls className="..." />
+               or embed a YouTube/Vimeo iframe */}
+          <div className="relative w-full aspect-video rounded-2xl overflow-hidden border border-neutral-800 bg-neutral-950 flex items-center justify-center group cursor-pointer">
+            <div className="absolute inset-0 bg-gradient-to-br from-neutral-900 to-black" />
+            <div className="relative z-10 flex flex-col items-center gap-4">
+              <div className="w-16 h-16 rounded-full bg-white/10 border border-white/20 flex items-center justify-center group-hover:bg-white/20 transition-colors">
+                <Play className="w-7 h-7 text-white ml-1" />
+              </div>
+              <p className="text-neutral-500 text-sm tracking-wide uppercase">Your guarantee video goes here</p>
+            </div>
+          </div>
+          <p className="text-neutral-600 text-sm">— Roger Rari</p>
+        </motion.div>
+      </section>
+
       {/* SECTION 8 — Pricing */}
       <section className="py-32 px-6 bg-neutral-950">
         <motion.div 
