@@ -152,7 +152,7 @@ export default function Home() {
 
       {/* SECTION 3 — My Story */}
       <section className="py-32 px-6">
-        <motion.div 
+        <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
@@ -162,7 +162,26 @@ export default function Home() {
           <motion.h2 variants={fadeUp} className="text-4xl md:text-6xl font-bold tracking-tighter">
             Two Years Ago I Was Terrified.
           </motion.h2>
-          
+
+          {/* Before videos — shy era */}
+          <motion.div variants={fadeUp} className="grid grid-cols-2 gap-3">
+            {["/shy-1.mp4", "/shy-2.mp4"].map((src, i) => (
+              <div key={i} className="relative aspect-[9/16] rounded-xl overflow-hidden border border-neutral-800">
+                <video
+                  src={src}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
+                {i === 0 && (
+                  <div className="absolute bottom-3 left-3 text-xs text-white/60 font-medium tracking-widest uppercase">Before</div>
+                )}
+              </div>
+            ))}
+          </motion.div>
+
           <div className="space-y-8 text-xl md:text-2xl text-neutral-400 leading-relaxed font-light">
             <motion.p variants={fadeUp}>
               Two years ago I was scared of public transport because there were too many people. I was scared to sit next to girls. Scared to start conversations. Scared of judgement. Scared of embarrassing myself.
