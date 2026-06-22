@@ -114,6 +114,24 @@ export default function Home() {
             Learn the exact process I used to go from socially anxious and terrified of judgement to living freely, talking to strangers, creating content in public, and expressing myself without fear.
           </motion.p>
 
+          {/* Social proof stats */}
+          <motion.div variants={fadeUp} className="flex items-center justify-center gap-8 pt-2">
+            <div className="text-center">
+              <p className="text-2xl md:text-3xl font-bold text-white">50M+</p>
+              <p className="text-xs text-white/50 uppercase tracking-widest mt-1">Views</p>
+            </div>
+            <div className="w-px h-10 bg-white/10" />
+            <div className="text-center">
+              <p className="text-2xl md:text-3xl font-bold text-white">130K+</p>
+              <p className="text-xs text-white/50 uppercase tracking-widest mt-1">Followers</p>
+            </div>
+            <div className="w-px h-10 bg-white/10" />
+            <div className="text-center">
+              <p className="text-2xl md:text-3xl font-bold text-white">All</p>
+              <p className="text-xs text-white/50 uppercase tracking-widest mt-1">Platforms</p>
+            </div>
+          </motion.div>
+
           <motion.div variants={fadeUp} className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
             <Button size="lg" className="w-full sm:w-auto h-14 px-8 text-lg font-medium bg-white text-black hover:bg-neutral-200 rounded-full" asChild>
               {/* // TODO: Replace '#checkout' with your Stripe Checkout URL */}
