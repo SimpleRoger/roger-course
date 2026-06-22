@@ -182,21 +182,26 @@ export default function Home() {
 
           {/* Before videos — shy era */}
           <motion.div variants={fadeUp} className="grid grid-cols-2 gap-3">
-            {["/shy-1.mp4", "/shy-2.mp4"].map((src, i) => (
-              <div key={i} className="relative aspect-[9/16] rounded-xl overflow-hidden border border-neutral-800">
-                <video
-                  src={src}
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  className="absolute inset-0 w-full h-full object-cover"
-                />
-                {i === 0 && (
-                  <div className="absolute bottom-3 left-3 text-xs text-white/60 font-medium tracking-widest uppercase">Before</div>
-                )}
-              </div>
-            ))}
+            {/* Left — image */}
+            <div className="relative aspect-[9/16] rounded-xl overflow-hidden border border-neutral-800">
+              <img
+                src="/shy-before.png"
+                alt="Before — shy era"
+                className="absolute inset-0 w-full h-full object-cover"
+              />
+              <div className="absolute bottom-3 left-3 text-xs text-white/60 font-medium tracking-widest uppercase">Before</div>
+            </div>
+            {/* Right — video */}
+            <div className="relative aspect-[9/16] rounded-xl overflow-hidden border border-neutral-800">
+              <video
+                src="/shy-2.mp4"
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="absolute inset-0 w-full h-full object-cover"
+              />
+            </div>
           </motion.div>
 
           <div className="space-y-8 text-xl md:text-2xl text-neutral-400 leading-relaxed font-light">
