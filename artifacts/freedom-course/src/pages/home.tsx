@@ -208,15 +208,16 @@ export default function Home() {
             <motion.p variants={fadeUp}>
               Two years ago I was <span className="font-bold text-red-500">scared</span> of public transport because there were too many people. I was <span className="font-bold text-red-500">scared</span> to sit next to girls. <span className="font-bold text-red-500">Scared</span> to start conversations. <span className="font-bold text-red-500">Scared</span> of judgement. <span className="font-bold text-red-500">Scared</span> of embarrassing myself.
             </motion.p>
-            {/* Roger photo */}
-            <motion.div variants={fadeUp} className="flex justify-center py-4">
-              <div className="relative w-56 md:w-72 aspect-[9/16] rounded-2xl overflow-hidden border border-neutral-800">
-                <img
-                  src="/roger-rari.png"
-                  alt="Roger Rari"
-                  className="absolute inset-0 w-full h-full object-cover object-top"
-                />
-              </div>
+            {/* Roger story video */}
+            <motion.div variants={fadeUp} className="rounded-2xl overflow-hidden border border-neutral-800 aspect-video">
+              <video
+                src="/roger-story.mp4"
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full h-full object-cover"
+              />
             </motion.div>
 
             <motion.p variants={fadeUp} className="text-white">
