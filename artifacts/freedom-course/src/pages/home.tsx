@@ -127,7 +127,7 @@ export default function Home() {
             </div>
             <div className="w-px h-10 bg-white/10" />
             <div className="text-center">
-              <p className="text-2xl md:text-3xl font-bold text-white">All</p>
+              <p className="text-base md:text-lg font-bold text-white">TikTok · Instagram · YouTube</p>
               <p className="text-xs text-white/50 uppercase tracking-widest mt-1">Platforms</p>
             </div>
           </motion.div>
