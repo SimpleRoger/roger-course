@@ -380,20 +380,28 @@ export default function Home() {
             variants={staggerContainer}
             className="grid grid-cols-1 md:grid-cols-3 gap-6"
           >
-            {[
-              { name: "James M.", quote: "I used to freeze up even ordering coffee. This course didn't just give me tips, it completely rewired how I view other people. I actually look forward to social situations now." },
-              { name: "Sarah K.", quote: "The rejection training module is worth the price alone. Roger breaks down the exact steps so clearly. I've done things in the last month I wouldn't have dreamed of doing a year ago." },
-              { name: "David T.", quote: "I thought I was just naturally introverted and awkward. Turns out I was just carrying around a lot of fear. This is the most practical, real-world guide to social freedom out there." }
-            ].map((testimonial, i) => (
-              <motion.div key={i} variants={fadeUp}>
-                <Card className="bg-black border-neutral-800 h-full">
-                  <CardContent className="p-8 flex flex-col justify-between h-full space-y-8">
-                    <p className="text-neutral-400 leading-relaxed text-lg font-light">"{testimonial.quote}"</p>
-                    <p className="text-white font-medium">— {testimonial.name}</p>
-                  </CardContent>
-                </Card>
-              </motion.div>
-            ))}
+            {/* DM screenshot card */}
+            <motion.div variants={fadeUp} className="md:col-span-2">
+              <Card className="bg-black border-neutral-800 h-full">
+                <CardContent className="p-6 space-y-3">
+                  <p className="text-xs text-white/40 uppercase tracking-widest mb-4">Real DM from a follower</p>
+                  <div className="grid grid-cols-2 gap-2">
+                    <img src="/dm-sewp-1.jpg" alt="DM from Sewp" className="rounded-xl w-full object-cover" />
+                    <img src="/dm-sewp-2.jpg" alt="DM from Sewp continued" className="rounded-xl w-full object-cover" />
+                  </div>
+                </CardContent>
+              </Card>
+            </motion.div>
+
+            {/* Pull quote from the DM */}
+            <motion.div variants={fadeUp}>
+              <Card className="bg-black border-neutral-800 h-full">
+                <CardContent className="p-8 flex flex-col justify-between h-full space-y-8">
+                  <p className="text-neutral-400 leading-relaxed text-lg font-light">"You have truly made me a free man. Thank you for embracing yourself and unapologetically doing your wonderful service to society."</p>
+                  <p className="text-white font-medium">— Soup, @sewp.010</p>
+                </CardContent>
+              </Card>
+            </motion.div>
           </motion.div>
         </div>
       </section>
