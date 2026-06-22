@@ -31,7 +31,6 @@ export default function Home() {
         */}
         {(() => {
           const tiles: { type: "image" | "video"; src: string }[] = [
-            { type: "image", src: "/collage-1.jpeg" },
             { type: "video", src: "/collage-2.mp4" },
             { type: "video", src: "/collage-3.mp4" },
             { type: "video", src: "/collage-4.mp4" },
