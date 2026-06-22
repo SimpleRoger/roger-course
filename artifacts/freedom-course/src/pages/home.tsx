@@ -91,37 +91,40 @@ export default function Home() {
           );
         })()}
         
-        <motion.div 
+        <motion.div
           initial="hidden"
           animate="visible"
           variants={staggerContainer}
-          className="max-w-4xl mx-auto space-y-8 z-10"
+          className="relative max-w-4xl mx-auto space-y-8 z-10 px-4 py-8 rounded-2xl"
+          style={{ background: "rgba(0,0,0,0.35)", backdropFilter: "blur(2px)" }}
         >
-          <motion.h1 
+          <motion.h1
             variants={fadeUp}
-            className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1.1]"
+            className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1.1] text-white"
+            style={{ textShadow: "0 2px 20px rgba(0,0,0,0.8)" }}
           >
             Stop Caring <br className="hidden md:block" /> What People Think.
           </motion.h1>
-          
-          <motion.p 
+
+          <motion.p
             variants={fadeUp}
-            className="text-lg md:text-xl text-neutral-400 max-w-2xl mx-auto leading-relaxed"
+            className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto leading-relaxed"
+            style={{ textShadow: "0 1px 12px rgba(0,0,0,0.9)" }}
           >
             Learn the exact process I used to go from socially anxious and terrified of judgement to living freely, talking to strangers, creating content in public, and expressing myself without fear.
           </motion.p>
-          
-          <motion.div variants={fadeUp} className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8">
+
+          <motion.div variants={fadeUp} className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
             <Button size="lg" className="w-full sm:w-auto h-14 px-8 text-lg font-medium bg-white text-black hover:bg-neutral-200 rounded-full" asChild>
               {/* // TODO: Replace '#checkout' with your Stripe Checkout URL */}
               <a href="#checkout">Pre-Order Now — $39 AUD</a>
             </Button>
-            <Button size="lg" variant="outline" className="w-full sm:w-auto h-14 px-8 text-lg font-medium border-neutral-800 hover:bg-neutral-900 rounded-full" asChild>
+            <Button size="lg" variant="outline" className="w-full sm:w-auto h-14 px-8 text-lg font-medium border-white/60 text-white hover:bg-white/10 rounded-full" asChild>
               <a href="#trailer">Watch Trailer</a>
             </Button>
           </motion.div>
-          
-          <motion.p variants={fadeUp} className="text-sm text-neutral-500 pt-4">
+
+          <motion.p variants={fadeUp} className="text-sm text-white/70 pt-2">
             Founding Member Pricing. Lifetime Access. <br className="sm:hidden" /> Price increases to $99 upon launch.
           </motion.p>
         </motion.div>
