@@ -206,7 +206,7 @@ export default function Home() {
 
           <div className="space-y-8 text-xl md:text-2xl text-neutral-400 leading-relaxed font-light">
             <motion.p variants={fadeUp}>
-              Two years ago I was scared of public transport because there were too many people. I was scared to sit next to girls. Scared to start conversations. Scared of judgement. Scared of embarrassing myself.
+              Two years ago I was <span className="font-bold text-red-500">scared</span> of public transport because there were too many people. I was <span className="font-bold text-red-500">scared</span> to sit next to girls. <span className="font-bold text-red-500">Scared</span> to start conversations. <span className="font-bold text-red-500">Scared</span> of judgement. <span className="font-bold text-red-500">Scared</span> of embarrassing myself.
             </motion.p>
             <motion.p variants={fadeUp} className="text-white">
               Today I create content in public viewed by millions, talk to strangers, approach uncomfortable situations, and live with a level of freedom I never thought was possible.
