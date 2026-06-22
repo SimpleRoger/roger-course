@@ -448,7 +448,7 @@ export default function Home() {
         >
           <div className="space-y-3">
             <h2 className="text-3xl md:text-4xl font-bold tracking-tighter">My Personal Guarantee</h2>
-            <p className="text-neutral-400 text-lg max-w-xl mx-auto">Yes. If you go through the entire course — complete every video and all the homework assignments and still feel it wasn't worth it, reach out within 30 days for a full refund. No questions asked.</p>
+            <p className="text-neutral-400 text-lg max-w-xl mx-auto">If you go through the entire course — complete every video and all the homework assignments and still feel it wasn't worth it, reach out within 30 days for a full refund. No questions asked.</p>
           </div>
           <p className="text-neutral-600 text-sm">— Roger Rari</p>
         </motion.div>
