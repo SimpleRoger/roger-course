@@ -276,6 +276,56 @@ export default function Home() {
         </div>
       </section>
 
+      {/* CASE STUDY — Jayden */}
+      <section className="py-32 px-6 bg-black">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-80px" }}
+          variants={staggerContainer}
+          className="max-w-5xl mx-auto"
+        >
+          <motion.p variants={fadeUp} className="text-xs tracking-[0.3em] uppercase text-neutral-500 mb-6 text-center">Real Result</motion.p>
+          <motion.h2 variants={fadeUp} className="text-3xl md:text-5xl font-bold tracking-tighter text-center mb-16">
+            We Met A Random Fan In Melbourne.<br className="hidden md:block" /> He Was Terrified.
+          </motion.h2>
+
+          <div className="grid md:grid-cols-2 gap-10 items-center">
+            {/* Photo */}
+            <motion.div variants={fadeUp} className="relative rounded-2xl overflow-hidden border border-neutral-800">
+              <img
+                src="/case-study-jayden.png"
+                alt="Jayden — fan transformation"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-black/90 to-transparent">
+                <p className="text-white font-medium">@jaydendesilva</p>
+                <p className="text-neutral-400 text-sm">Random fan. Melbourne. One night.</p>
+              </div>
+            </motion.div>
+
+            {/* Story text */}
+            <motion.div variants={fadeUp} className="space-y-6 text-lg text-neutral-400 leading-relaxed">
+              <p className="text-white text-xl md:text-2xl font-light leading-relaxed">
+                "He was scared. Anxious. The kind of guy who blends into the background and hopes no one notices him."
+              </p>
+              <p>
+                We brought Jayden along for the night — a complete stranger who'd followed us online. We took him through our stunts, pushed him into situations that terrified him, and watched something shift.
+              </p>
+              <p>
+                By the end of the night he was a different person. Not because he got lucky — because he got exposure.
+              </p>
+              <p className="text-white">
+                I can't do that with every person who finds me online. That's exactly why I built this course.
+              </p>
+              <p className="text-neutral-600 text-base">
+                The course is that night, bottled. The process, the framework, the reps — available to you whenever you're ready.
+              </p>
+            </motion.div>
+          </div>
+        </motion.div>
+      </section>
+
       {/* SECTION 6 — Testimonials */}
       <section className="py-32 px-6 bg-neutral-950">
         <div className="max-w-6xl mx-auto">
