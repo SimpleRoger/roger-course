@@ -35,6 +35,7 @@ export default function Home() {
             { type: "video", src: "/collage-2.mp4" },
             { type: "video", src: "/collage-3.mp4" },
             { type: "video", src: "/collage-4.mp4" },
+            { type: "video", src: "/collage-5.mp4" },
             // Drop more files into public/ and add them here
           ];
           const isSingle = tiles.length === 1;
