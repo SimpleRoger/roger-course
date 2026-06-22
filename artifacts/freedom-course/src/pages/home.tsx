@@ -340,6 +340,14 @@ export default function Home() {
       <footer className="py-12 border-t border-neutral-900 text-center text-neutral-600">
         <div className="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="font-medium text-neutral-400">Roger Rari — The Freedom Course</p>
+          <a
+            href="https://www.instagram.com/roger.rari/?hl=en"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-neutral-400 hover:text-white transition-colors duration-200 text-sm"
+          >
+            @roger.rari
+          </a>
           <p className="text-sm">© {new Date().getFullYear()} All rights reserved.</p>
         </div>
       </footer>
