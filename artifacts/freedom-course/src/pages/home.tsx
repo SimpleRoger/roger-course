@@ -24,8 +24,43 @@ export default function Home() {
     <div className="min-h-screen bg-black text-white selection:bg-white selection:text-black">
       {/* SECTION 1 — Hero */}
       <section className="relative min-h-[100dvh] flex flex-col items-center justify-center px-6 py-24 text-center overflow-hidden">
-        {/* Background gradient/glow effect */}
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-neutral-900 via-black to-black -z-10" />
+        {/* VIDEO COLLAGE BACKGROUND — replace src values with your actual video URLs */}
+        <div className="absolute inset-0 -z-10">
+          <div className="grid grid-cols-3 md:grid-cols-4 h-full w-full">
+            {[
+              // TODO: Replace each src with a path to your video clip, e.g. "/videos/clip1.mp4"
+              // You can also use hosted URLs from Cloudflare, S3, etc.
+              null, null, null, null,
+              null, null, null, null,
+              null, null, null, null,
+            ].map((src, i) => (
+              <div key={i} className="relative overflow-hidden">
+                {src ? (
+                  <video
+                    src={src}
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    className="absolute inset-0 w-full h-full object-cover"
+                  />
+                ) : (
+                  // Placeholder tile shown until you add real videos
+                  <div
+                    className="absolute inset-0 w-full h-full"
+                    style={{
+                      background: `hsl(${(i * 31) % 360}, 8%, ${6 + (i % 3) * 3}%)`,
+                    }}
+                  />
+                )}
+              </div>
+            ))}
+          </div>
+          {/* Dark overlay for text legibility */}
+          <div className="absolute inset-0 bg-black/75" />
+          {/* Vignette edges */}
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_30%,_black_100%)]" />
+        </div>
         
         <motion.div 
           initial="hidden"
