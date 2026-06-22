@@ -134,8 +134,7 @@ export default function Home() {
 
           <motion.div variants={fadeUp} className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
             <Button size="lg" className="w-full sm:w-auto h-14 px-8 text-lg font-medium bg-white text-black hover:bg-neutral-200 rounded-full" asChild>
-              {/* // TODO: Replace '#checkout' with your Stripe Checkout URL */}
-              <a href="#checkout">Pre-Order Now — $39 AUD</a>
+              <a href="https://buy.stripe.com/8x200jbY87yjbfjfL3aVa00" target="_blank" rel="noopener noreferrer">Pre-Order Now — $39 AUD</a>
             </Button>
             <Button size="lg" variant="outline" className="w-full sm:w-auto h-14 px-8 text-lg font-medium border-white/60 text-white hover:bg-white/10 rounded-full" asChild>
               <a href="#trailer">Watch Trailer</a>
@@ -473,8 +472,7 @@ export default function Home() {
             </ul>
 
             <Button size="lg" className="w-full h-16 text-xl font-medium bg-white text-black hover:bg-neutral-200 rounded-full" asChild>
-              {/* // TODO: Replace '#checkout' with your Stripe Checkout URL */}
-              <a href="#checkout">Pre-Order Now</a>
+              <a href="https://buy.stripe.com/8x200jbY87yjbfjfL3aVa00" target="_blank" rel="noopener noreferrer">Pre-Order Now</a>
             </Button>
           </div>
         </motion.div>
@@ -500,8 +498,7 @@ export default function Home() {
           
           <motion.div variants={fadeUp}>
             <Button size="lg" className="h-16 px-10 text-xl font-medium bg-white text-black hover:bg-neutral-200 rounded-full" asChild>
-              {/* // TODO: Replace '#checkout' with your Stripe Checkout URL */}
-              <a href="#checkout">Join The Founding Members</a>
+              <a href="https://buy.stripe.com/8x200jbY87yjbfjfL3aVa00" target="_blank" rel="noopener noreferrer">Join The Founding Members</a>
             </Button>
           </motion.div>
         </motion.div>
