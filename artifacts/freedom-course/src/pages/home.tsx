@@ -487,9 +487,9 @@ export default function Home() {
             </div>
             <p className="text-neutral-400 mb-10">One-time payment. Lifetime access.</p>
 
-            <ul className="space-y-4 mb-10 text-left max-w-sm mx-auto">
+            <ul className="space-y-4 mb-8 text-left max-w-sm mx-auto">
               {[
-                "Lifetime Access",
+                "Lifetime Access To All 6 Lessons",
                 "Future Updates Included",
                 "Founding Member Pricing",
                 "Price Increases To $99 After Launch"
@@ -500,6 +500,21 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+
+            <div className="mb-10 rounded-2xl border border-white/10 bg-white/5 p-5 text-left max-w-sm mx-auto">
+              <div className="flex items-center gap-2 mb-3">
+                <span className="text-xs font-semibold tracking-widest uppercase text-white/40">Bonus</span>
+                <span className="text-xs bg-white text-black font-semibold rounded-full px-2 py-0.5">Free</span>
+              </div>
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 shrink-0 flex items-center justify-center text-xl">🧘</div>
+                <div>
+                  <p className="font-semibold text-white text-sm mb-1">Mindfulness App Access</p>
+                  <p className="text-neutral-400 text-xs leading-relaxed">Course buyers get free access to the companion iOS mindfulness app — the daily tool to keep your mind sharp while you do the work.</p>
+                  <p className="text-white/30 text-xs mt-2">iOS only</p>
+                </div>
+              </div>
+            </div>
 
             <Button size="lg" className="w-full h-16 text-xl font-medium bg-white text-black hover:bg-neutral-200 rounded-full" asChild>
               <a href="https://buy.stripe.com/8x200jbY87yjbfjfL3aVa00" target="_blank" rel="noopener noreferrer">Pre-Order Now</a>
