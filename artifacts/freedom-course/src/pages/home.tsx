@@ -1,8 +1,11 @@
+import { useCallback, useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Play, Check, ChevronDown } from "lucide-react";
+import { Play, Check, ChevronDown, ChevronLeft, ChevronRight } from "lucide-react";
+import useEmblaCarousel from "embla-carousel-react";
+import Autoplay from "embla-carousel-autoplay";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 40 },
@@ -18,6 +21,97 @@ const staggerContainer = {
     }
   }
 };
+
+const DM_SLIDES = [
+  {
+    images: ["/dm-sewp-1.jpg", "/dm-sewp-2.jpg"],
+    quote: "You have truly made me a free man.",
+    handle: "@sewp.010",
+  },
+];
+
+function DmCarousel() {
+  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [
+    Autoplay({ delay: 4000, stopOnInteraction: true }),
+  ]);
+  const [selectedIndex, setSelectedIndex] = useState(0);
+
+  const scrollPrev = useCallback(() => emblaApi?.scrollPrev(), [emblaApi]);
+  const scrollNext = useCallback(() => emblaApi?.scrollNext(), [emblaApi]);
+
+  useEffect(() => {
+    if (!emblaApi) return;
+    const onSelect = () => setSelectedIndex(emblaApi.selectedScrollSnap());
+    emblaApi.on("select", onSelect);
+    return () => { emblaApi.off("select", onSelect); };
+  }, [emblaApi]);
+
+  return (
+    <section className="py-32 px-6 bg-neutral-950">
+      <div className="max-w-2xl mx-auto">
+        <motion.h2
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          variants={fadeUp}
+          className="text-3xl md:text-5xl font-bold mb-4 tracking-tight text-center"
+        >
+          What People Are Saying
+        </motion.h2>
+        <p className="text-white/30 text-sm text-center mb-14 uppercase tracking-widest">Real DMs</p>
+
+        <div className="relative">
+          <div className="overflow-hidden rounded-2xl" ref={emblaRef}>
+            <div className="flex">
+              {DM_SLIDES.map((slide, i) => (
+                <div key={i} className="flex-[0_0_100%] min-w-0">
+                  <div className="bg-black border border-neutral-800 rounded-2xl p-6 mx-1">
+                    <div className={`grid gap-3 mb-6 ${slide.images.length === 1 ? "grid-cols-1" : "grid-cols-2"}`}>
+                      {slide.images.map((src, j) => (
+                        <img key={j} src={src} alt={`DM from ${slide.handle}`} className="rounded-xl w-full object-cover" />
+                      ))}
+                    </div>
+                    <p className="text-white/70 text-base italic leading-relaxed mb-3">"{slide.quote}"</p>
+                    <p className="text-white/40 text-sm">{slide.handle}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {DM_SLIDES.length > 1 && (
+            <>
+              <button
+                onClick={scrollPrev}
+                className="absolute left-[-20px] top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 border border-white/10 flex items-center justify-center transition-colors"
+              >
+                <ChevronLeft className="w-5 h-5 text-white" />
+              </button>
+              <button
+                onClick={scrollNext}
+                className="absolute right-[-20px] top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 border border-white/10 flex items-center justify-center transition-colors"
+              >
+                <ChevronRight className="w-5 h-5 text-white" />
+              </button>
+            </>
+          )}
+        </div>
+
+        {DM_SLIDES.length > 1 && (
+          <div className="flex justify-center gap-2 mt-6">
+            {DM_SLIDES.map((_, i) => (
+              <button
+                key={i}
+                onClick={() => emblaApi?.scrollTo(i)}
+                className={`w-1.5 h-1.5 rounded-full transition-all ${i === selectedIndex ? "bg-white w-4" : "bg-white/20"}`}
+              />
+            ))}
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
 
 export default function Home() {
   return (
@@ -367,50 +461,7 @@ export default function Home() {
       </section>
 
       {/* SECTION 6 — Testimonials */}
-      <section className="py-32 px-6 bg-neutral-950">
-        <div className="max-w-6xl mx-auto">
-          <motion.h2 
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={fadeUp}
-            className="text-3xl md:text-5xl font-bold mb-16 tracking-tight text-center"
-          >
-            What Students Are Saying
-          </motion.h2>
-
-          <motion.div 
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={staggerContainer}
-            className="grid grid-cols-1 md:grid-cols-3 gap-6"
-          >
-            {/* DM screenshot card */}
-            <motion.div variants={fadeUp} className="md:col-span-2">
-              <Card className="bg-black border-neutral-800 h-full">
-                <CardContent className="p-6 space-y-3">
-                  <p className="text-xs text-white/40 uppercase tracking-widest mb-4">Real DM from a follower</p>
-                  <div className="grid grid-cols-2 gap-2">
-                    <img src="/dm-sewp-1.jpg" alt="DM from Sewp" className="rounded-xl w-full object-cover" />
-                    <img src="/dm-sewp-2.jpg" alt="DM from Sewp continued" className="rounded-xl w-full object-cover" />
-                  </div>
-                </CardContent>
-              </Card>
-            </motion.div>
-
-            {/* Pull quote from the DM */}
-            <motion.div variants={fadeUp}>
-              <Card className="bg-black border-neutral-800 h-full">
-                <CardContent className="p-8 flex flex-col justify-between h-full space-y-8">
-                  <p className="text-neutral-400 leading-relaxed text-lg font-light">"You have truly made me a free man. Thank you for embracing yourself and unapologetically doing your wonderful service to society."</p>
-                  <p className="text-white font-medium">— Soup, @sewp.010</p>
-                </CardContent>
-              </Card>
-            </motion.div>
-          </motion.div>
-        </div>
-      </section>
+      <DmCarousel />
 
       {/* SECTION 7 — FAQ */}
       <section className="py-32 px-6">
