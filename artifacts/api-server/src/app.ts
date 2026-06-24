@@ -26,7 +26,14 @@ app.use(
   }),
 );
 app.use(cors());
-app.use(express.json());
+app.use(
+  express.json({
+    verify: (_req, _res, buf) => {
+      (_req as import("express").Request & { rawBody: Buffer }).rawBody = buf;
+    },
+  }),
+);
+app.use("/api/stripe/webhook", express.raw({ type: "application/json" }));
 app.use(express.urlencoded({ extended: true }));
 
 app.use("/api", router);
