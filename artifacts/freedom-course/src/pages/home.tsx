@@ -24,8 +24,13 @@ const staggerContainer = {
 
 const DM_SLIDES = [
   {
-    images: ["/dm-sewp-1.jpg", "/dm-sewp-2.jpg"],
+    images: ["/dm-sewp-1.jpg"],
     quote: "You have truly made me a free man.",
+    handle: "@sewp.010",
+  },
+  {
+    images: ["/dm-sewp-2.jpg"],
+    quote: "Trying to articulate the love I feel for you is like trying to count the stars.",
     handle: "@sewp.010",
   },
   {
