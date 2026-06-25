@@ -413,6 +413,7 @@ export default function Home() {
                 bio: "Creator of Life Maxxing. 50M+ views. Helping people live without fear.",
                 initials: "RR",
                 gradient: "from-neutral-700 to-neutral-900",
+                photo: "/roger-rari-pfp.jpg",
               },
               {
                 handle: "@tevonisfree",
@@ -439,8 +440,14 @@ export default function Home() {
                 rel="noopener noreferrer"
                 className="group flex flex-col items-center text-center gap-5 p-8 rounded-2xl bg-neutral-950 border border-neutral-900 hover:border-neutral-700 transition-colors"
               >
-                <div className={`w-20 h-20 rounded-full bg-gradient-to-br ${teacher.gradient} border border-white/10 flex items-center justify-center shrink-0`}>
-                  <span className="text-white text-xl font-bold">{teacher.initials}</span>
+                <div className="w-20 h-20 rounded-full border border-white/10 overflow-hidden shrink-0">
+                  {teacher.photo ? (
+                    <img src={teacher.photo} alt={teacher.name} className="w-full h-full object-cover" />
+                  ) : (
+                    <div className={`w-full h-full bg-gradient-to-br ${teacher.gradient} flex items-center justify-center`}>
+                      <span className="text-white text-xl font-bold">{teacher.initials}</span>
+                    </div>
+                  )}
                 </div>
                 <div>
                   <p className="font-semibold text-white text-lg mb-1">{teacher.name}</p>
