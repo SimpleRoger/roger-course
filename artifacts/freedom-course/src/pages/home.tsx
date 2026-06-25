@@ -422,6 +422,7 @@ export default function Home() {
                 bio: "Freedom coach and content creator helping people break out of their comfort zone.",
                 initials: "T",
                 gradient: "from-neutral-600 to-neutral-800",
+                photo: "/tevon-pfp.jpg",
               },
               {
                 handle: "@joyboyjayme",
