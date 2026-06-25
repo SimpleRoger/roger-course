@@ -41,7 +41,7 @@ const SEED_PRINCIPLES = [
     title: "MAIN CHARACTER SYNDROME",
     description: "Everyone is the main character in their own story. People aren't thinking about you as much as you think. Stop performing for strangers and start living authentically.",
     orderIndex: 7,
-    bunnyVideoId: "4d2be72a-f857-4bf6-b81c-a0a8161340db",
+    bunnyVideoId: "4d2be72a-f857-4bf6-b81c-a0a616134ddb",
   },
   {
     title: "THE BOOMERANG",
