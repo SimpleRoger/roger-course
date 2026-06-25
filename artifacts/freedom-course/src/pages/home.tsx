@@ -88,7 +88,7 @@ function DmCarousel() {
                   <div className="bg-black border border-neutral-800 rounded-2xl p-6 mx-1">
                     <div className={`grid gap-3 mb-6 ${slide.images.length === 1 ? "grid-cols-1" : "grid-cols-2"}`}>
                       {slide.images.map((src, j) => (
-                        <img key={j} src={src} alt={`DM from ${slide.handle}`} className="rounded-xl w-full object-cover object-bottom max-h-72" />
+                        <img key={j} src={src} alt={`DM from ${slide.handle}`} className="rounded-xl w-full object-cover object-center max-h-80" />
                       ))}
                     </div>
                     <p className="text-white/70 text-base italic leading-relaxed mb-3">"{slide.quote}"</p>
