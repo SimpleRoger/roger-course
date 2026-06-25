@@ -225,7 +225,7 @@ export default function Home() {
           </motion.div>
 
           {/* Social proof stats */}
-          <motion.div variants={fadeUp} className="flex items-center justify-center gap-8 pt-2">
+          <motion.div variants={fadeUp} className="flex items-center justify-center gap-6 md:gap-10 pt-2">
             <div className="text-center">
               <p className="text-2xl md:text-3xl font-bold text-white">50M+</p>
               <p className="text-xs text-white/50 uppercase tracking-widest mt-1">Views</p>
@@ -235,9 +235,9 @@ export default function Home() {
               <p className="text-2xl md:text-3xl font-bold text-white">130K+</p>
               <p className="text-xs text-white/50 uppercase tracking-widest mt-1">Followers</p>
             </div>
-            <div className="w-px h-10 bg-white/10" />
-            <div className="text-center">
-              <p className="text-base md:text-lg font-bold text-white">TikTok · Instagram · YouTube</p>
+            <div className="hidden sm:block w-px h-10 bg-white/10" />
+            <div className="hidden sm:block text-center">
+              <p className="text-base font-bold text-white">TikTok · Instagram · YouTube</p>
               <p className="text-xs text-white/50 uppercase tracking-widest mt-1">Platforms</p>
             </div>
           </motion.div>
