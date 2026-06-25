@@ -117,7 +117,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-black text-white selection:bg-white selection:text-black">
       <nav className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4">
-        <span className="text-white/50 text-xs tracking-widest uppercase">The Freedom Course</span>
+        <span className="text-white/50 text-xs tracking-widest uppercase">Life Maxxing</span>
         <a href="/login" className="text-white text-sm font-medium bg-white/10 hover:bg-white/20 border border-white/20 rounded-full px-5 py-2 transition-colors">
           Sign In
         </a>
@@ -200,19 +200,29 @@ export default function Home() {
         >
           <motion.h1
             variants={fadeUp}
-            className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1.1] text-white"
+            className="text-6xl md:text-8xl lg:text-9xl font-bold tracking-tighter leading-[1] text-white"
             style={{ textShadow: "0 2px 20px rgba(0,0,0,0.8)" }}
           >
-            Stop Caring <br className="hidden md:block" /> What People Think.
+            LIFE MAXXING
           </motion.h1>
 
           <motion.p
             variants={fadeUp}
-            className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto leading-relaxed"
+            className="text-xl md:text-2xl text-white/80 font-light tracking-wide"
             style={{ textShadow: "0 1px 12px rgba(0,0,0,0.9)" }}
           >
-            Learn the exact process I used to go from socially anxious and terrified of judgement to living freely, talking to strangers, creating content in public, and expressing myself without fear.
+            9 Principles That Will Transform Your Life
           </motion.p>
+
+          <motion.div
+            variants={fadeUp}
+            className="flex flex-col items-center gap-1 text-white/60 text-base md:text-lg"
+            style={{ textShadow: "0 1px 12px rgba(0,0,0,0.9)" }}
+          >
+            <span>Master your mind.</span>
+            <span>Build your body.</span>
+            <span>Enjoy your life.</span>
+          </motion.div>
 
           {/* Social proof stats */}
           <motion.div variants={fadeUp} className="flex items-center justify-center gap-8 pt-2">
@@ -234,7 +244,7 @@ export default function Home() {
 
           <motion.div variants={fadeUp} className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
             <Button size="lg" className="w-full sm:w-auto h-14 px-8 text-lg font-medium bg-white text-black hover:bg-neutral-200 rounded-full" asChild>
-              <a href="https://buy.stripe.com/8x200jbY87yjbfjfL3aVa00" target="_blank" rel="noopener noreferrer">Pre-Order Now — $39 AUD</a>
+              <a href="https://buy.stripe.com/8x200jbY87yjbfjfL3aVa00" target="_blank" rel="noopener noreferrer">Start Life Maxxing — $39 AUD</a>
             </Button>
             <Button size="lg" variant="outline" className="w-full sm:w-auto h-14 px-8 text-lg font-medium border-white/60 text-white hover:bg-white/10 rounded-full" asChild>
               <a href="#trailer">Watch Trailer</a>
@@ -373,39 +383,57 @@ export default function Home() {
         </div>
       </section>
 
-      {/* SECTION 5 — Course Curriculum */}
+      {/* SECTION 5 — The Philosophy */}
       <section className="py-32 px-6">
         <div className="max-w-3xl mx-auto">
-          <motion.h2 
+          <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeUp}
-            className="text-3xl md:text-5xl font-bold mb-16 tracking-tight text-center"
+            className="text-center mb-16"
           >
-            Course Curriculum
-          </motion.h2>
+            <p className="text-xs tracking-[0.3em] uppercase text-neutral-500 mb-4">What's Inside</p>
+            <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">The Philosophy</h2>
+            <p className="text-neutral-400 text-lg max-w-xl mx-auto leading-relaxed">
+              Over 4 hours of premium cinematic lessons built around nine timeless principles.
+            </p>
+          </motion.div>
 
           <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeUp}
-            className="space-y-4"
+            className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-12"
           >
             {[
-              { num: "01", title: "Why You Care What People Think" },
-              { num: "02", title: "The Confidence Myth" },
-              { num: "03", title: "Exposure And Fear" },
-              { num: "04", title: "Rejection Training" },
-              { num: "05", title: "Identity Shifts" },
-              { num: "06", title: "Freedom" }
-            ].map((module, i) => (
-              <div key={i} className="flex items-center gap-6 p-6 md:p-8 rounded-2xl bg-neutral-950 border border-neutral-900">
-                <span className="text-2xl md:text-3xl font-light text-neutral-600">{module.num}</span>
-                <span className="text-xl md:text-2xl font-medium">{module.title}</span>
+              "Self-belief",
+              "Confidence",
+              "Discipline",
+              "Gratitude",
+              "Physical health",
+              "Mental resilience",
+              "Emotional freedom",
+              "Strong relationships",
+              "A meaningful life",
+            ].map((trait, i) => (
+              <div key={i} className="flex items-center gap-3 p-4 rounded-xl bg-neutral-950 border border-neutral-900">
+                <span className="text-neutral-600 text-xs font-mono">{String(i + 1).padStart(2, "0")}</span>
+                <span className="text-white/70 text-sm">{trait}</span>
               </div>
             ))}
+          </motion.div>
+
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUp}
+            className="text-center space-y-3"
+          >
+            <p className="text-neutral-500 text-sm">The principles remain hidden until you begin the course.</p>
+            <p className="text-neutral-600 text-sm">The journey is designed to unfold one principle at a time.</p>
           </motion.div>
         </div>
       </section>
@@ -484,8 +512,8 @@ export default function Home() {
           >
             <Accordion type="single" collapsible className="w-full space-y-4">
               {[
-                { q: "When does the course launch?", a: "The course is launching very soon. Pre-order now to lock in the founding member price of $39 AUD before it increases to $99." },
-                { q: "Is this for beginners?", a: "Yes — whether you've struggled your whole life or just want to push past a wall, this course was built for real people who want real change." },
+                { q: "When does the course launch?", a: "Life Maxxing is launching very soon. Pre-order now to lock in the founding member price of $39 AUD before it increases to $99." },
+                { q: "Is this for beginners?", a: "Yes — Life Maxxing was built for anyone who wants to live a happier, healthier and more meaningful life. Whether you're starting from zero or pushing past a wall, the principles apply to everyone." },
                 { q: "Will I get future updates?", a: "Absolutely. Founding members get lifetime access and all future updates included at no extra cost." }
               ].map((faq, i) => (
                 <AccordionItem key={i} value={`item-${i}`} className="border-neutral-800 bg-neutral-950 px-6 rounded-xl">
@@ -540,7 +568,7 @@ export default function Home() {
 
             <ul className="space-y-4 mb-8 text-left max-w-sm mx-auto">
               {[
-                "Lifetime Access To All 6 Lessons",
+                "Lifetime Access To All 9 Principles",
                 "Future Updates Included",
                 "Founding Member Pricing",
                 "Price Increases To $99 After Launch"
@@ -568,7 +596,7 @@ export default function Home() {
             </div>
 
             <Button size="lg" className="w-full h-16 text-xl font-medium bg-white text-black hover:bg-neutral-200 rounded-full" asChild>
-              <a href="https://buy.stripe.com/8x200jbY87yjbfjfL3aVa00" target="_blank" rel="noopener noreferrer">Pre-Order Now</a>
+              <a href="https://buy.stripe.com/8x200jbY87yjbfjfL3aVa00" target="_blank" rel="noopener noreferrer">Start Life Maxxing</a>
             </Button>
           </div>
         </motion.div>
@@ -594,7 +622,7 @@ export default function Home() {
           
           <motion.div variants={fadeUp}>
             <Button size="lg" className="h-16 px-10 text-xl font-medium bg-white text-black hover:bg-neutral-200 rounded-full" asChild>
-              <a href="https://buy.stripe.com/8x200jbY87yjbfjfL3aVa00" target="_blank" rel="noopener noreferrer">Join The Founding Members</a>
+              <a href="https://buy.stripe.com/8x200jbY87yjbfjfL3aVa00" target="_blank" rel="noopener noreferrer">Start Life Maxxing</a>
             </Button>
           </motion.div>
         </motion.div>
@@ -603,7 +631,7 @@ export default function Home() {
       {/* FOOTER */}
       <footer className="py-12 border-t border-neutral-900 text-center text-neutral-600">
         <div className="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="font-medium text-neutral-400">Roger Rari — The Freedom Course</p>
+          <p className="font-medium text-neutral-400">Roger Rari — Life Maxxing</p>
           <a
             href="https://www.instagram.com/roger.rari/?hl=en"
             target="_blank"

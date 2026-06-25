@@ -1,0 +1,158 @@
+Update the existing course platform.
+
+Do NOT redesign the website.
+
+Keep the current UI, layout, styling, typography, spacing, animations, colours and functionality exactly as they are.
+
+This update is only changing the branding and course structure.
+
+⸻
+
+Rename the course to:
+
+LIFE MAXXING
+
+Subtitle:
+
+9 Principles That Will Transform Your Life
+
+Short description:
+
+Life Maxxing is a philosophy for living a happier, healthier and more meaningful life. Instead of teaching disconnected lessons, the course is built around nine timeless principles that completely change how you think, act and live.
+
+⸻
+
+Replace every occurrence of:
+
+“Modules”
+
+and
+
+“Lessons”
+
+with
+
+Principles
+
+throughout the application.
+
+⸻
+
+The dashboard should simply display:
+
+9 Principles
+
+Do NOT reveal the names of the principles anywhere before the user begins the course.
+
+The names are intentionally hidden to create curiosity.
+
+Only show:
+
+* Principle I
+* Principle II
+* Principle III
+* etc.
+
+Each card should display:
+
+* Principle number
+* Runtime
+* Progress
+* Locked / Completed state
+
+Do NOT reveal titles until the user opens each principle.
+
+⸻
+
+Each principle page should contain:
+
+* Large principle title
+* Subtitle
+* Embedded video
+* Slide presentation
+* Reflection section
+* Notes
+* Previous / Next navigation
+* Progress tracking
+
+Reuse the existing page layout.
+
+⸻
+
+Landing Page
+
+Update the hero section.
+
+Title:
+
+LIFE MAXXING
+
+Subtitle:
+
+9 Principles That Will Transform Your Life
+
+Supporting copy:
+
+Master your mind.
+
+Build your body.
+
+Enjoy your life.
+
+Primary CTA:
+
+Start Life Maxxing
+
+⸻
+
+Replace the curriculum section.
+
+Instead of listing modules or lesson names, create a section called:
+
+The Philosophy
+
+Display something similar to:
+
+⸻
+
+What’s Inside
+
+Over 4 hours of premium cinematic lessons built around nine timeless principles.
+
+These principles will help you develop:
+
+• Self-belief
+
+• Confidence
+
+• Discipline
+
+• Gratitude
+
+• Physical health
+
+• Mental resilience
+
+• Emotional freedom
+
+• Strong relationships
+
+• A happier and more meaningful life
+
+The principles remain hidden until you begin the course.
+
+The journey is designed to unfold one principle at a time.
+
+⸻
+
+Do not reveal any principle names on the landing page.
+
+The names should only be revealed after a student purchases the course and begins their journey.
+
+This mystery is intentional and should be preserved.
+
+⸻
+
+Keep every existing feature exactly as it currently works.
+
+Only update the branding, wording and course structure to match the new Life Maxxing philosophy.
