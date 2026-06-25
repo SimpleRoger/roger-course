@@ -7,15 +7,52 @@ import type { Request } from "express";
 const router = Router();
 
 const SEED_PRINCIPLES = [
-  { title: "Self-Belief", description: "The root of everything. Without believing in yourself, nothing else in this course will stick. We rebuild your identity from the ground up.", orderIndex: 1 },
-  { title: "Confidence", description: "Not fake confidence. The real kind that grows from within, through action, not affirmation. You will learn how to create it on demand.", orderIndex: 2 },
-  { title: "Discipline", description: "The bridge between who you are and who you want to become. Most people skip this bridge. You won't.", orderIndex: 3 },
-  { title: "Gratitude", description: "Learn to want what you already have, while still becoming who you want to be. The paradox that changes everything.", orderIndex: 4 },
-  { title: "Physical Health", description: "Your body is your foundation. A strong body creates a strong mind. We cover movement, nutrition and the habits that transform your physical life.", orderIndex: 5 },
-  { title: "Mental Resilience", description: "The ability to take hits, keep going, and grow stronger from every setback. This is the principle that keeps all the others alive.", orderIndex: 6 },
-  { title: "Emotional Freedom", description: "Stop being controlled by your emotions. Start using them to drive you. Learn to feel everything without being ruled by any of it.", orderIndex: 7 },
-  { title: "Relationships", description: "The quality of your life is the quality of your relationships. We cover how to build deep connections, set boundaries, and attract the right people.", orderIndex: 8 },
-  { title: "Purpose", description: "Find your reason for being. When you know why, you can endure any how. The final principle ties every other together.", orderIndex: 9 },
+  {
+    title: "BE HAPPY. HAVE FUN.",
+    description: "Life isn't meant to be taken so seriously. Life is a game. Enjoy the journey, laugh at yourself, create memories, and don't sacrifice happiness chasing success.",
+    orderIndex: 1,
+  },
+  {
+    title: "I AM GOD",
+    description: "Become your own source of validation. Your opinion of yourself matters more than anyone else's. Stop seeking approval and build confidence from within.",
+    orderIndex: 2,
+  },
+  {
+    title: "THE GHOST",
+    description: "Stop living with a version of yourself that no longer exists. Let go of regret, embarrassment, and old identities. Your past is a lesson, not your future.",
+    orderIndex: 3,
+  },
+  {
+    title: "DELUSIONAL MINDSET",
+    description: "Believe before the evidence exists. Become the person first. Reality follows identity and consistent action.",
+    orderIndex: 4,
+  },
+  {
+    title: "SALAD THEORY",
+    description: "Every decision is a vote for your future. Every small choice compounds. Choose what your future self will thank you for, even when it's harder today.",
+    orderIndex: 5,
+  },
+  {
+    title: "BODY FIRST",
+    description: "Fix the body. Transform the mind. Exercise, sleep, nutrition, sunlight, and movement are the foundation of confidence, discipline, and mental wellbeing.",
+    orderIndex: 6,
+  },
+  {
+    title: "MAIN CHARACTER SYNDROME",
+    description: "Everyone is the main character in their own story. People aren't thinking about you as much as you think. Stop performing for strangers and start living authentically.",
+    orderIndex: 7,
+    bunnyVideoId: "4d2be72a-f857-4bf6-b81c-a0a8161340db",
+  },
+  {
+    title: "THE BOOMERANG",
+    description: "Treat others the way you'd want to be treated. Kindness, respect, generosity, and character come back to you through stronger relationships and a better reputation.",
+    orderIndex: 8,
+  },
+  {
+    title: "GRATITUDE",
+    description: "Appreciate today while building tomorrow. You can be ambitious and grateful at the same time. Happiness comes from appreciating what you have while still striving for more.",
+    orderIndex: 9,
+  },
 ];
 
 async function seedIfEmpty() {
