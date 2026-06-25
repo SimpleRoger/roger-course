@@ -28,6 +28,21 @@ const DM_SLIDES = [
     quote: "You have truly made me a free man.",
     handle: "@sewp.010",
   },
+  {
+    images: ["/dm-sj.png"],
+    quote: "Thank u Roger, because of you I've started to embrace myself more. Thank u so much.",
+    handle: "@starscouldvomit",
+  },
+  {
+    images: ["/dm-mina.png"],
+    quote: "You're my inspiration to be more free, and I've been trying to ignore those feelings.",
+    handle: "@mushrooomina",
+  },
+  {
+    images: ["/dm-vervants.png"],
+    quote: "I just wanted to give this message as thanks for this past year, indirectly helping me become who I am right now. I have goals and I know I can achieve them.",
+    handle: "@vervants",
+  },
 ];
 
 function DmCarousel() {
