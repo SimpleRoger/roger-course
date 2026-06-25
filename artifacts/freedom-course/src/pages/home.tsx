@@ -340,43 +340,42 @@ export default function Home() {
         </motion.div>
       </section>
 
-      {/* SECTION 4 — What You'll Learn */}
+      {/* SECTION 4 — What You'll Become */}
       <section className="py-32 px-6 bg-neutral-950">
-        <div className="max-w-5xl mx-auto">
-          <motion.h2 
+        <div className="max-w-xl mx-auto">
+          <motion.h2
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeUp}
-            className="text-3xl md:text-5xl font-bold mb-16 tracking-tight text-center"
+            className="text-3xl md:text-5xl font-bold mb-14 tracking-tight text-center"
           >
-            What You'll Learn
+            What You'll Become
           </motion.h2>
-          
-          <motion.div 
+
+          <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-50px" }}
             variants={staggerContainer}
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+            className="flex flex-col gap-4"
           >
             {[
-              "Stop Caring About Judgement",
-              "Overcome Social Anxiety",
-              "Build Real Confidence",
-              "Handle Rejection",
-              "Talk To Anyone",
-              "Become Socially Free"
+              "Live without fear",
+              "Build unshakable confidence",
+              "Stop seeking validation",
+              "Create a healthier body and mind",
+              "Let go of your past",
+              "Make better decisions every day",
+              "Build meaningful relationships",
+              "Find happiness in the present",
+              "Live life on your own terms",
             ].map((item, i) => (
-              <motion.div key={i} variants={fadeUp}>
-                <Card className="bg-black border-neutral-800 h-full">
-                  <CardContent className="p-8 flex items-start gap-4">
-                    <div className="w-8 h-8 rounded-full bg-neutral-900 flex items-center justify-center shrink-0">
-                      <Check className="w-4 h-4 text-white" />
-                    </div>
-                    <span className="text-lg font-medium text-neutral-200">{item}</span>
-                  </CardContent>
-                </Card>
+              <motion.div key={i} variants={fadeUp} className="flex items-center gap-4">
+                <div className="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center shrink-0">
+                  <Check className="w-3.5 h-3.5 text-white" />
+                </div>
+                <span className="text-lg text-neutral-200">{item}</span>
               </motion.div>
             ))}
           </motion.div>
