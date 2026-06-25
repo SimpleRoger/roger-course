@@ -30,3 +30,8 @@ externalPort = 80
 [[ports]]
 localPort = 18313
 externalPort = 3000
+
+[userenv]
+
+[userenv.shared]
+VITE_BUNNY_LIBRARY_ID = "930933"
