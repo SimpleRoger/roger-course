@@ -340,15 +340,15 @@ export default function Home() {
         </motion.div>
       </section>
 
-      {/* SECTION 4 — What You'll Become */}
+      {/* SECTION 4 — After This Course */}
       <section className="py-32 px-6 bg-neutral-950">
-        <div className="max-w-xl mx-auto">
+        <div className="max-w-2xl mx-auto">
           <motion.h2
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeUp}
-            className="text-3xl md:text-5xl font-bold mb-14 tracking-tight text-center"
+            className="text-3xl md:text-5xl font-bold mb-16 tracking-tight text-center"
           >
             After This Course You Will…
           </motion.h2>
@@ -358,7 +358,7 @@ export default function Home() {
             whileInView="visible"
             viewport={{ once: true, margin: "-50px" }}
             variants={staggerContainer}
-            className="flex flex-col gap-4"
+            className="flex flex-col"
           >
             {[
               "Care less about what people think",
@@ -368,11 +368,16 @@ export default function Home() {
               "Feel happier day to day",
               "Develop a stronger mindset",
             ].map((item, i) => (
-              <motion.div key={i} variants={fadeUp} className="flex items-center gap-4">
-                <div className="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center shrink-0">
-                  <Check className="w-3.5 h-3.5 text-white" />
-                </div>
-                <span className="text-lg text-neutral-200">{item}</span>
+              <motion.div
+                key={i}
+                variants={fadeUp}
+                className="flex items-center gap-6 py-5 border-b border-white/8 group"
+              >
+                <span className="text-white/25 text-sm font-mono shrink-0 w-5 text-right tabular-nums">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span className="text-xl md:text-2xl font-medium text-white flex-1">{item}</span>
+                <Check className="w-5 h-5 text-white/20 shrink-0" />
               </motion.div>
             ))}
           </motion.div>
