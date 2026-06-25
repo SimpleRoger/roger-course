@@ -105,7 +105,8 @@ function CourseDashboard() {
                   >
                     <span className="text-white/20 text-sm font-serif w-8 shrink-0">{roman}</span>
                     <div className="flex-1">
-                      <p className="font-semibold text-white group-hover:text-white/90">Principle {roman}</p>
+                      <p className="text-white/40 text-xs tracking-widest uppercase mb-0.5">Principle {roman}</p>
+                      <p className="font-semibold text-white group-hover:text-white/90">{p.title}</p>
                     </div>
                     <svg className="w-4 h-4 text-white/20 group-hover:text-white/50 transition-colors shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
