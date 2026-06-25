@@ -350,7 +350,7 @@ export default function Home() {
             variants={fadeUp}
             className="text-3xl md:text-5xl font-bold mb-14 tracking-tight text-center"
           >
-            What You'll Become
+            After This Course You Will…
           </motion.h2>
 
           <motion.div
@@ -361,15 +361,12 @@ export default function Home() {
             className="flex flex-col gap-4"
           >
             {[
-              "Live without fear",
-              "Build unshakable confidence",
-              "Stop seeking validation",
-              "Create a healthier body and mind",
-              "Let go of your past",
-              "Make better decisions every day",
-              "Build meaningful relationships",
-              "Find happiness in the present",
-              "Live life on your own terms",
+              "Care less about what people think",
+              "Become your own source of validation",
+              "Stop overthinking every interaction",
+              "Build habits that compound for life",
+              "Feel happier day to day",
+              "Develop a stronger mindset",
             ].map((item, i) => (
               <motion.div key={i} variants={fadeUp} className="flex items-center gap-4">
                 <div className="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center shrink-0">
